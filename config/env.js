@@ -15,7 +15,7 @@ const schema = {
     },
     NODE_ENV: {
       type: "string",
-      default: "development",
+      default: "production",
       enum: ["development", "testing", "production", "staging"],
     },
   },
