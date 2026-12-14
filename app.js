@@ -121,8 +121,21 @@ fastify.get('/project-version/:projectId', async request => {
 
 fastify.register(fastifyStatic, {
   root: path.join(__dirname, "public"),
-  prefix: "/public/",
+  prefix: "/",
 });
+
+// A single route that serves the index.html file,
+// `fastify-static` will take care of the rest.
+fastify.route({
+  method: 'GET',
+  path: '/',
+  handler: onBundle
+})
+
+function onBundle (req, reply) {
+  // `.sendFile` is a decorator added by `fastify-static`
+  reply.sendFile('wordgard.html')
+}
 
 fastify.listen({ port: env.port, host: '0.0.0.0' }, (err, address) => {
   if (err) {
