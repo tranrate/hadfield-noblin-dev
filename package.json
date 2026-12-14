@@ -1,7 +1,7 @@
 {
   "name": "hadfieldnoblin",
   "version": "1.0.0",
-  "description": "HadfieldNoblin website",
+  "description": "HadfieldNoblin development",
   "main": "app.js",
   "type": "module",
   "scripts": {
@@ -12,13 +12,12 @@
   "author": "Martin Chapman",
   "license": "ISC",
   "dependencies": {
-    "@chenglou/pretext": "^0.0.8",
     "@fastify/cors": "^11.3.0",
     "@fastify/multipart": "^10.1.0",
     "@fastify/static": "^10.1.0",
     "@m3e/web": "^2.6.2",
     "@melroy89/fastify-mariadb": "^1.1.0",
     "env-schema": "^7.0.0",
-    "fastify": "^5.8.5"
+    "fastify": "^5.12.9"
   }
 }
