@@ -24,7 +24,7 @@ fastify.register(fastifyMariadb, {
   host: 'localhost',
   user: 'root',
   password: 'fRED!!wine62', 
-  database: 'hadfieldnoblin',
+  database: 'u152216922_hadfieldnoblin',
   connectionLimit: 5,
 })
 
