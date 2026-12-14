@@ -7,7 +7,7 @@ const schema = {
   properties: {
     PORT: {
       type: "number",
-      default: 3000,
+      default: 443,
     },
     LOG_LEVEL: {
       type: "string",
