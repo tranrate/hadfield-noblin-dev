@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "fastify start -l info app.js",
     "dev": "node --watch app.js"
   },
   "keywords": [],
