@@ -120,7 +120,7 @@ fastify.get('/project-version/:projectId', async request => {
 });
 
 fastify.register(fastifyStatic, {
-  root: path.join(__dirname, "public"),
+  root: [path.join(__dirname, "public"), uploadsDir],
   prefix: "/",
 });
 
