@@ -21,8 +21,8 @@ await fastify.register(routes);
 
 fastify.register(fastifyMariadb, {
   promise: true,
-  host: 'localhost',
-  user: 'root',
+  host: 'srv710.hstgr.io',
+  user: 'u152216922_root',
   password: 'fRED!!wine62', 
   database: 'u152216922_hadfieldnoblin',
   connectionLimit: 5,
