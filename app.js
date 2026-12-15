@@ -21,7 +21,7 @@ await fastify.register(routes);
 
 fastify.register(fastifyMariadb, {
   promise: true,
-  host: 'srv710.hstgr.io',
+  host: '127.0.0.1',
   user: 'u152216922_root',
   password: 'fRED!!wine62', 
   database: 'u152216922_hadfieldnoblin',
