@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-export const uploadsDir = path.join(__dirname, '../../../../public_html/uploads');
+export const uploadsDir = path.join(__dirname, '../../../../uploads');
 
 export const ensureUploadDir = async () => {
   await fs.mkdir(uploadsDir, { recursive: true });
