@@ -124,6 +124,10 @@ fastify.register(fastifyStatic, {
   prefix: "/",
 });
 
+fastify.setNotFoundHandler((req, res) => {
+  res.sendFile('index.html')
+})
+
 fastify.listen({ port: env.port, host: '0.0.0.0' }, (err, address) => {
   if (err) {
     fastify.log.error(err);
